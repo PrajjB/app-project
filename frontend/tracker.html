@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet & Deficiency Tracker</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-brand">NutriCheck</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tracker.html">Tracker</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Diet & Deficiency Tracker</h1>
+    <p>Track your meals, discover nutrient gaps, and improve your health one plate at a time.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- LEFT PANEL -->
+    <section class="panel panel-left">
+      <h2>Add Food Items</h2>
+      <p class="desc">Select foods you've eaten today and specify quantities to analyze your nutrition intake.</p>
+
+      <div class="input-group">
+        <label>Food Item</label>
+        <select id="food-select">
+          <option value="">Select a food</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Quantity (servings)</label>
+        <input type="number" id="quantity-input" value="1" min="0.5" step="0.5">
+      </div>
+
+      <button id="add-btn" class="btn btn-primary">Add to Meal</button>
+
+      <h3 class="subheading">Today's Items</h3>
+      <ul id="meals-list" class="meals-list"></ul>
+
+      <button id="calculate-btn" class="btn btn-secondary">Calculate Nutrition</button>
+    </section>
+
+    <!-- RIGHT PANEL -->
+    <section id="results-card" class="panel panel-right hidden">
+      <h2>Your Nutrition Summary</h2>
+      <p class="desc">These are today's intake results compared with recommended nutrition levels.</p>
+
+      <div id="totals" class="results-grid"></div>
+
+      <h3 class="subheading">Detected Deficiencies</h3>
+      <div id="deficiencies"></div>
+
+      <h3 class="subheading">Coverage & Severity</h3>
+      <div id="coverage"></div>
+
+      <h3 class="subheading">Recommended Foods</h3>
+      <div id="recommendations"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Powered by Python, Flask, Pandas & NumPy — Your companion for a smarter diet.</p>
+  </footer>
+
+  <script src="./scripts/script.js"></script>
+</body>
+</html> 
